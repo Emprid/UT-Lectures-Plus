@@ -1,5 +1,5 @@
 import { Accessor, Setter, createSignal } from 'solid-js';
-import { VttCue } from '../utils';
+import { VttCue } from '@/entrypoints/main.content/utils';
 
 interface CueSync {
     cues: Accessor<VttCue[]>;
